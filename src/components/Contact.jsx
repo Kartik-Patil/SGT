@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import emailjs from '@emailjs/browser';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -6,6 +7,8 @@ const Contact = () => {
     email: '',
     message: ''
   });
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitStatus, setSubmitStatus] = useState(null);
 
   const handleChange = (e) => {
     setFormData({
@@ -16,22 +19,35 @@ const Contact = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    
-    // For now, use mailto as a simple solution
-    // Create email content
-    const subject = encodeURIComponent(`New Contact Form Submission from ${formData.name}`);
-    const body = encodeURIComponent(
-      `Name: ${formData.name}\n` +
-      `Email: ${formData.email}\n` +
-      `Message:\n${formData.message}`
-    );
-    
-    // Open default email client
-    window.location.href = `mailto:saanjalibelgavi@gmail.com?subject=${subject}&body=${body}`;
-    
-    // Show success message and clear form
-    alert('Thank you for your message! Your email client will open to send the message.');
-    setFormData({ name: '', email: '', message: '' });
+    setIsSubmitting(true);
+    setSubmitStatus(null);
+
+    try {
+      // EmailJS configuration
+      const serviceId = 'service_xxxxxxx'; // You need to replace this
+      const templateId = 'template_xxxxxxx'; // You need to replace this
+      const publicKey = 'YOUR_PUBLIC_KEY'; // You need to replace this
+
+      const templateParams = {
+        from_name: formData.name,
+        from_email: formData.email,
+        message: formData.message,
+        to_email: 'sgt.tech.info@gmail.com'
+      };
+
+      await emailjs.send(serviceId, templateId, templateParams, publicKey);
+      
+      setSubmitStatus('success');
+      setFormData({ name: '', email: '', message: '' });
+      
+      setTimeout(() => setSubmitStatus(null), 5000);
+    } catch (error) {
+      console.error('Email sending failed:', error);
+      setSubmitStatus('error');
+      setTimeout(() => setSubmitStatus(null), 5000);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -109,11 +125,24 @@ const Contact = () => {
 
               <button
                 type="submit"
-                className="w-full text-white px-8 py-4 rounded-lg font-semibold text-lg hover:shadow-2xl hover:scale-110 transition-all duration-300 animate-shimmer overflow-hidden relative"
+                disabled={isSubmitting}
+                className="w-full text-white px-8 py-4 rounded-lg font-semibold text-lg hover:shadow-2xl hover:scale-110 transition-all duration-300 animate-shimmer overflow-hidden relative disabled:opacity-50 disabled:cursor-not-allowed"
                 style={{ background: 'linear-gradient(90deg, #00D4FF, #6A5DFF)' }}
               >
-                Send Message
+                {isSubmitting ? 'Sending...' : 'Send Message'}
               </button>
+
+              {/* Status Messages */}
+              {submitStatus === 'success' && (
+                <div className="p-4 bg-green-50 border border-green-200 rounded-lg text-green-800 text-center animate-fade-in">
+                  ✓ Message sent successfully! We'll get back to you soon.
+                </div>
+              )}
+              {submitStatus === 'error' && (
+                <div className="p-4 bg-red-50 border border-red-200 rounded-lg text-red-800 text-center animate-fade-in">
+                  ✗ Failed to send message. Please try again or email us directly at sgt.tech.info@gmail.com
+                </div>
+              )}
             </form>
           </div>
 
@@ -137,8 +166,8 @@ const Contact = () => {
                   </div>
                   <div>
                     <h4 className="font-semibold mb-1">Email</h4>
-                    <a href="mailto:saanjalibelgavi@gmail.com" className="text-white/90 hover:text-white transition-colors">
-                      saanjalibelgavi@gmail.com
+                    <a href="mailto:sgt.tech.info@gmail.com" className="text-white/90 hover:text-white transition-colors">
+                      sgt.tech.info@gmail.com
                     </a>
                   </div>
                 </div>

@@ -5,17 +5,29 @@ import contentMod1 from '../assets/Project screenshots/AI powered content modera
 import contentMod2 from '../assets/Project screenshots/AI powered content moderation/AI powered content moderation 2.png';
 import contentMod3 from '../assets/Project screenshots/AI powered content moderation/AI powered content moderation 3.jpeg';
 import voiceCompanion from '../assets/Project screenshots/AI powered Voice companion/AI powered voice companion 1.png';
-import textToImage from '../assets/Project screenshots/AI powered text to image /visinory Forge AI.png';
+import textToImage from '../assets/Project screenshots/AI powered text to image/visinory Forge AI.png';
 import ecommerce1 from '../assets/Project screenshots/Ecommerce/Loom&key screenshot 1.png';
 import ecommerce2 from '../assets/Project screenshots/Ecommerce/Loom&key screenshot 2.png';
 import ecommerce3 from '../assets/Project screenshots/Ecommerce/Loom&key screenshot 3.png';
 import hospital1 from '../assets/Project screenshots/Hospital portal/doctor_patient portal screenshot 1.png';
 import hospital3 from '../assets/Project screenshots/Hospital portal/doctor patient portal scrrenshot 3.png';
 import hospital4 from '../assets/Project screenshots/Hospital portal/doctor patient portal scrrenshot  4.png';
-import landing1 from '../assets/Project screenshots/Landing page /calloc screentshot 1 .png';
-import landing2 from '../assets/Project screenshots/Landing page /calloc screentshot 2.png';
 import pulse1 from '../assets/Project screenshots/Pulse CMR/pulse CMR  screenshot 1.png';
 import pulse2 from '../assets/Project screenshots/Pulse CMR/pulse CMR  screenshot 2.png';
+import grocery1 from '../assets/Project screenshots/grocery store system /grocery store screenshot 1.png';
+import grocery2 from '../assets/Project screenshots/grocery store system /grocery store screenshot 2.png';
+import grocery3 from '../assets/Project screenshots/grocery store system /grocery store screenshot 3.png';
+import grocery4 from '../assets/Project screenshots/grocery store system /grocery store screenshot 4.png';
+import institute1 from '../assets/Project screenshots/institute management system/management system screeenshot 1.png';
+import institute2 from '../assets/Project screenshots/institute management system/management system screeenshot 2.png';
+import institute3 from '../assets/Project screenshots/institute management system/management system screeenshot 3.png';
+import institute4 from '../assets/Project screenshots/institute management system/management system screeenshot 4.png';
+import institute5 from '../assets/Project screenshots/institute management system/management system screeenshot 5.png';
+import institute6 from '../assets/Project screenshots/institute management system/management system screeenshot 6.png';
+import learning1 from '../assets/Project screenshots/Learning platform /LP screenshot 1.png';
+import learning2 from '../assets/Project screenshots/Learning platform /LP screenshot 2.png';
+import learning3 from '../assets/Project screenshots/Learning platform /LP screenshot 3.png';
+import learning4 from '../assets/Project screenshots/Learning platform /LP screenshot 4.png';
 
 const Projects = () => {
   const projectRefs = useRef([]);
@@ -88,13 +100,6 @@ const Projects = () => {
       category: 'Healthcare Tech'
     },
     {
-      title: 'Landing Page Builder',
-      description: 'A modern, responsive landing page built with React, JavaScript, and Firebase Storage. Designed for fast performance, dynamic content handling, and simple data management.',
-      technologies: ['React', 'JavaScript', 'Firebase', 'CSS3'],
-      images: [landing1, landing2],
-      category: 'Web Development'
-    },
-    {
       title: 'Medical Diagnosis Assist',
       description: 'An AI-driven medical support tool that helps analyze symptoms and provides predictive insights using ML models. Built with a React frontend and Python AI API, it offers quick and accurate diagnosis assistance.',
       technologies: ['React', 'Python', 'TensorFlow', 'ML'],
@@ -114,6 +119,27 @@ const Projects = () => {
       technologies: ['React', 'Python', 'FastAPI', 'Stable Diffusion'],
       images: [textToImage],
       category: 'AI & ML'
+    },
+    {
+      title: 'Grocery Store System',
+      description: 'A comprehensive grocery store management system built with modern web technologies. It features inventory management, point-of-sale functionality, customer tracking, and real-time stock updates for efficient store operations.',
+      technologies: ['React', 'PHP', 'MySQL', 'Bootstrap'],
+      images: [grocery1, grocery2, grocery3, grocery4],
+      category: 'Business Solutions'
+    },
+    {
+      title: 'Institute Management System',
+      description: 'A complete educational institute management platform designed to streamline administrative tasks. Features include student enrollment, attendance tracking, grade management, course scheduling, and staff coordination in one unified system.',
+      technologies: ['React', 'PHP', 'MySQL', 'REST API'],
+      images: [institute1, institute2, institute3, institute4, institute5, institute6],
+      category: 'Education Tech'
+    },
+    {
+      title: 'Learning Platform',
+      description: 'An interactive online learning platform that connects students with educational content. Built with React and modern backend technologies, it offers course management, video lectures, assessments, and progress tracking for an engaging learning experience.',
+      technologies: ['React', 'Node.js', 'MongoDB', 'Express'],
+      images: [learning1, learning2, learning3, learning4],
+      category: 'Education Tech'
     }
   ];
 

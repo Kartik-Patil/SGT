@@ -15,7 +15,7 @@ const Team = () => {
       social: {
         linkedin: '#',
         twitter: '#',
-        email: 'saanjalibelgavi@gmail.com'
+        email: 'sgt.tech.info@gmail.com'
       }
     },
     {
@@ -27,7 +27,7 @@ const Team = () => {
       social: {
         linkedin: '#',
         twitter: '#',
-        email: 'saanjalibelgavi@gmail.com'
+        email: 'sgt.tech.info@gmail.com'
       },
       portfolio: 'https://saanjalibelgavi.web.app/'
     },
@@ -40,7 +40,7 @@ const Team = () => {
       social: {
         linkedin: '#',
         twitter: '#',
-        email: 'saanjalibelgavi@gmail.com'
+        email: 'sgt.tech.info@gmail.com'
       },
       portfolio: 'https://kartikbvb-resume.vercel.app'
     },
@@ -53,7 +53,7 @@ const Team = () => {
       social: {
         linkedin: '#',
         twitter: '#',
-        email: 'saanjalibelgavi@gmail.com'
+        email: 'sgt.tech.info@gmail.com'
       }
     }
   ];
