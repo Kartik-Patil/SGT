@@ -14,23 +14,23 @@ import hospital3 from '../assets/Project screenshots/Hospital portal/doctor pati
 import hospital4 from '../assets/Project screenshots/Hospital portal/doctor patient portal scrrenshot  4.png';
 import pulse1 from '../assets/Project screenshots/Pulse CMR/pulse CMR  screenshot 1.png';
 import pulse2 from '../assets/Project screenshots/Pulse CMR/pulse CMR  screenshot 2.png';
-import grocery1 from '../assets/Project screenshots/grocery store system /grocery store screenshot 1.png';
-import grocery2 from '../assets/Project screenshots/grocery store system /grocery store screenshot 2.png';
-import grocery3 from '../assets/Project screenshots/grocery store system /grocery store screenshot 3.png';
-import grocery4 from '../assets/Project screenshots/grocery store system /grocery store screenshot 4.png';
+import grocery1 from '../assets/Project screenshots/grocery store system/grocery store screenshot 1.png';
+import grocery2 from '../assets/Project screenshots/grocery store system/grocery store screenshot 2.png';
+import grocery3 from '../assets/Project screenshots/grocery store system/grocery store screenshot 3.png';
+import grocery4 from '../assets/Project screenshots/grocery store system/grocery store screenshot 4.png';
 import institute1 from '../assets/Project screenshots/institute management system/management system screeenshot 1.png';
 import institute2 from '../assets/Project screenshots/institute management system/management system screeenshot 2.png';
 import institute3 from '../assets/Project screenshots/institute management system/management system screeenshot 3.png';
 import institute4 from '../assets/Project screenshots/institute management system/management system screeenshot 4.png';
 import institute5 from '../assets/Project screenshots/institute management system/management system screeenshot 5.png';
 import institute6 from '../assets/Project screenshots/institute management system/management system screeenshot 6.png';
-import learning1 from '../assets/Project screenshots/Learning platform /LP screenshot 1.png';
-import learning2 from '../assets/Project screenshots/Learning platform /LP screenshot 2.png';
-import learning3 from '../assets/Project screenshots/Learning platform /LP screenshot 3.png';
-import learning4 from '../assets/Project screenshots/Learning platform /LP screenshot 4.png';
-import sadm1 from '../assets/Project screenshots/Self adaptive defence mesh /SADM screenshot 1 .png';
-import sadm2 from '../assets/Project screenshots/Self adaptive defence mesh /SADM screenshot 2.png';
-import sadm3 from '../assets/Project screenshots/Self adaptive defence mesh /SADM screenshot 3.png';
+import learning1 from '../assets/Project screenshots/Learning platform/LP screenshot 1.png';
+import learning2 from '../assets/Project screenshots/Learning platform/LP screenshot 2.png';
+import learning3 from '../assets/Project screenshots/Learning platform/LP screenshot 3.png';
+import learning4 from '../assets/Project screenshots/Learning platform/LP screenshot 4.png';
+import sadm1 from '../assets/Project screenshots/Self adaptive defence mesh/SADM screenshot 1 .png';
+import sadm2 from '../assets/Project screenshots/Self adaptive defence mesh/SADM screenshot 2.png';
+import sadm3 from '../assets/Project screenshots/Self adaptive defence mesh/SADM screenshot 3.png';
 
 const Projects = () => {
   const projectRefs = useRef([]);
