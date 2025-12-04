@@ -30,7 +30,7 @@ const Team = () => {
     {
       name: 'Kartik Patil',
       role: 'Lead AI/ML Developer',
-      description: 'Lead AI/ML developer with 2 years of experience in developing cutting-edge artificial intelligence and machine learning solutions.',
+      description: 'AI/ML developer with strong full-stack skills, published IEEE researcher, and builder of innovative production-grade solutions through impactful real-world projects and technical expertise.',
       photo: kartikPhoto,
       expertise: ['AI/ML', 'Python', 'Deep Learning', 'TensorFlow'],
       social: {
