@@ -28,6 +28,9 @@ import learning1 from '../assets/Project screenshots/Learning platform /LP scree
 import learning2 from '../assets/Project screenshots/Learning platform /LP screenshot 2.png';
 import learning3 from '../assets/Project screenshots/Learning platform /LP screenshot 3.png';
 import learning4 from '../assets/Project screenshots/Learning platform /LP screenshot 4.png';
+import sadm1 from '../assets/Project screenshots/Self adaptive defence mesh /SADM screenshot 1 .png';
+import sadm2 from '../assets/Project screenshots/Self adaptive defence mesh /SADM screenshot 2.png';
+import sadm3 from '../assets/Project screenshots/Self adaptive defence mesh /SADM screenshot 3.png';
 
 const Projects = () => {
   const projectRefs = useRef([]);
@@ -140,6 +143,13 @@ const Projects = () => {
       technologies: ['React', 'Node.js', 'MongoDB', 'Express'],
       images: [learning1, learning2, learning3, learning4],
       category: 'Education Tech'
+    },
+    {
+      title: 'Self-Adaptive Defence Mesh',
+      description: 'An advanced cybersecurity platform that provides real-time threat detection and adaptive defense mechanisms. Built with Flask and MongoDB, it monitors network activity, identifies security threats, and automatically adjusts defense strategies to protect against evolving cyber attacks.',
+      technologies: ['Flask', 'MongoDB', 'Python', 'Cybersecurity'],
+      images: [sadm1, sadm2, sadm3],
+      category: 'Cybersecurity'
     }
   ];
 

@@ -45,7 +45,7 @@ const Team = () => {
       photo: rohitPhoto,
       expertise: ['AI/ML', 'Python', 'Deep Learning', 'Data Science'],
       social: {
-        linkedin: '#'
+        linkedin: 'https://www.linkedin.com/in/rohit-shivsharan-subhedar-1478a732b'
       }
     }
   ];
